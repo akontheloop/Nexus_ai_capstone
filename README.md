@@ -20,7 +20,7 @@ model evaluation, explainable AI, and an interactive Gradio dashboard.
   
 ## Problem Statement
 
-Phishing attacks use deceptive URLs and websites to imitate trusted
+Phishing attacks use very deceptive URLs and websites to imitate trusted
 services and trick people into revealing sensitive information. NEXUS
 explores how URL characteristics and machine-learning models can help
 identify suspicious URLs before a user visits them.
